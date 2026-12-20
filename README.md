@@ -12,7 +12,7 @@ Downloadable Android builds of Zohaib Nawaz's apps. Each app has one release wit
 | Stickerbox Lite | Browse every sticker and GIF, customize them and add still or animated packs to WhatsApp | 1.3.0 | [stickerbox-lite.apk](https://github.com/zohaib-nawaz/release-apps/releases/download/stickerbox-lite/stickerbox-lite.apk) | [Release](https://github.com/zohaib-nawaz/release-apps/releases/tag/stickerbox-lite) |
 | SayIt DoIt | Truth or dare party game with your own cards, spin the bottle and scoring | 1.0.0 | [sayit-doit.apk](https://github.com/zohaib-nawaz/release-apps/releases/download/sayit-doit/sayit-doit.apk) | [Release](https://github.com/zohaib-nawaz/release-apps/releases/tag/sayit-doit) |
 | Time On Earth | Live timer of how long you have been alive, down to the second | 1.0.2 | [time-on-earth.apk](https://github.com/zohaib-nawaz/release-apps/releases/download/time-on-earth/time-on-earth.apk) | [Release](https://github.com/zohaib-nawaz/release-apps/releases/tag/time-on-earth) |
-| Hopwire | Send files between phones and computers over Wi-Fi with a QR code | 1.0.0 | [hopwire.apk](https://github.com/zohaib-nawaz/release-apps/releases/download/zn-share/hopwire.apk) | [Release](https://github.com/zohaib-nawaz/release-apps/releases/tag/zn-share) |
+| Ferrybox | Send files between phones and computers over Wi-Fi with a QR code | 1.0.0 | [ferrybox.apk](https://github.com/zohaib-nawaz/release-apps/releases/download/zn-share/ferrybox.apk) | [Release](https://github.com/zohaib-nawaz/release-apps/releases/tag/zn-share) |
 
 ## Install on Android
 
